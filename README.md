@@ -7,8 +7,8 @@
 <p align="center">一个始终置顶的 Windows 桌面小清单。展开看全天，收起看下一件事。</p>
 
 <p align="center">
-  <strong><a href="https://github.com/langelisiliu/today-checklist/releases/latest/download/TodayChecklist-Windows-Portable.zip">下载 Windows 便携版 ZIP</a></strong>
-  · <a href="https://github.com/langelisiliu/today-checklist/releases">版本记录</a>
+  <strong><a href="https://github.com/ZenmistDev/today-checklist/releases/latest/download/TodayChecklist-Windows-Portable.zip">下载 Windows 便携版 ZIP</a></strong>
+  · <a href="https://github.com/ZenmistDev/today-checklist/releases">版本记录</a>
 </p>
 
 <p align="center">
@@ -29,4 +29,4 @@
 - 任务与窗口设置分别保存在程序旁的 `今日任务.json` 和 `窗口设置.json`。更换电脑时，先退出程序，再复制整个文件夹。
 - 分享时请转发上方下载链接或原始 ZIP，避免把自己的清单和备份一起发出去。
 
-本仓库用于分发 Windows 便携版和使用说明。请从 [Releases](https://github.com/langelisiliu/today-checklist/releases/latest) 下载 `TodayChecklist-Windows-Portable.zip`。
+本仓库用于分发 Windows 便携版和使用说明。请从 [Releases](https://github.com/ZenmistDev/today-checklist/releases/latest) 下载 `TodayChecklist-Windows-Portable.zip`。
